@@ -1,0 +1,52 @@
+--- LifeFlow: Your Personal Digital Habits Report (2026-01-06) ---
+Total days analyzed: 53
+Overall average daily screen time: 358.89 minutes.
+
+--- Your Digital Personas Detected ---
+
+Persona: 'Heavy User'
+  - Average total screen time: 396.11 minutes.
+  - Top Apps for this Persona: youtube (75min), netflix (61min), whatsapp (44min)
+ Balance Tip: High screen time detected. Try the 20-20-20 rule: every 20 minutes, look at something 20 feet away for 20 seconds to reduce eye strain and promote balance.
+
+Persona: 'Light User'
+  - Average total screen time: 312.11 minutes.
+  - Top Apps for this Persona: youtube (56min), netflix (38min), whatsapp (35min)
+ Balance Tip: Great job keeping screen time low! Use this as a foundation to explore offline hobbies and maintain your healthy digital habits.
+
+Persona: 'Productive User'
+  - Average total screen time: 372.89 minutes.
+  - Top Apps for this Persona: google (46min), news (39min), whatsapp (34min)
+ Balance Tip: Your productive focus is inspiring! Remember to take short breaks to stretch and hydrate, keeping productivity sustainable.
+
+Persona: 'Social Butterfly'
+  - Average total screen time: 360.14 minutes.
+  - Top Apps for this Persona: instagram (54min), facebook (52min), snapchat (41min)
+ Balance Tip: Social media connects us, but real connections matter more. Schedule 'digital detox' hours for face-to-face interactions.
+
+--- Day of Week Trends ---
+
+Day: Monday
+  - Avg Total App Usage: 340.56 minutes. Top Apps: youtube (46min), whatsapp (36min)
+
+Day: Tuesday
+  - Avg Total App Usage: 347.29 minutes. Top Apps: youtube (55min), netflix (41min)
+
+Day: Wednesday
+  - Avg Total App Usage: 361.14 minutes. Top Apps: youtube (52min), netflix (39min)
+
+Day: Thursday
+  - Avg Total App Usage: 361.14 minutes. Top Apps: youtube (64min), netflix (52min)
+
+Day: Friday
+  - Avg Total App Usage: 369.00 minutes. Top Apps: youtube (52min), netflix (40min)
+
+Day: Saturday
+  - Avg Total App Usage: 378.00 minutes. Top Apps: youtube (60min), netflix (48min)
+
+Day: Sunday
+  - Avg Total App Usage: 360.00 minutes. Top Apps: youtube (51min), netflix (39min)
+
+Alert: Your overall average screen time is quite high. Consider reviewing your digital habits.
+
+--- Analysis Complete ---
