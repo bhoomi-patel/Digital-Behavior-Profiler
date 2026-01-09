@@ -1,6 +1,6 @@
 # LifeFlow: Your Personal Digital Habits Report
 
-A mini data science project that analyzes daily app usage logs to uncover digital habits, cluster them into diverse "personas" (e.g., Heavy User, Light User, Productive User, Social Butterfly, Show Lover, Media Consumer, Balanced User), and provide actionable insights for better screen time management.
+A mini project that analyzes daily app usage logs to uncover digital habits, cluster them into diverse "personas" (e.g., Heavy User, Light User, Productive User, Social Butterfly, Show Lover, Media Consumer, Balanced User), and provide actionable insights for better screen time management.
 
 ## Key Features
 - **Data Loading & Prep**: Loads CSV data, converts dates, extracts day of week.
